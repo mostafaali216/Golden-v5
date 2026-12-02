@@ -18,6 +18,6 @@
     "files": ["main.js", "preload.js", "www/**/*", "build/icon.png"],
     "win": { "icon": "build/icon.ico", "target": [{ "target": "nsis", "arch": ["x64"] }, { "target": "portable", "arch": ["x64"] }] },
     "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "shortcutName": "Golden" },
-    "artifactName": "Golden-${version}-${target}.${ext}"
+    "artifactName": "Golden-${version}-${arch}.${ext}"
   }
 }
